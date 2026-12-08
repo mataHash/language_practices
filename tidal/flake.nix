@@ -1,5 +1,5 @@
 {
-  description = "trial of tidal";
+  description = "Tidal Cycles";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/26.05";
@@ -21,6 +21,9 @@
           haskell-language-server
           ormolu
           haskellPackages.tidal
+          supercollider-with-sc3-plugins
+          jack2
+          git
         ];
       };
     });
